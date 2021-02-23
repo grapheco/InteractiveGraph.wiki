@@ -11,3 +11,4 @@
 * 使用Neo4j+InteractiveGraph实现豆瓣电影知识图谱可视化. https://www.jianshu.com/p/4c0f798e16b7
 * 安利一个惊艳的红楼梦可视化作品. https://zhuanlan.zhihu.com/p/44584551
 * Python分析红楼梦，宝玉和十二钗的人物关系. https://my.oschina.net/u/4599719/blog/4634751
+* 2020年最新知识图谱（python） 机器学习 深度学习进阶. https://www.bilibili.com/video/BV14a4y1j7mg?p=13
