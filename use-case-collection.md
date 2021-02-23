@@ -1,5 +1,13 @@
+### projects
 |username|organization|project & description|project url|
 |-|-|-|-|
 |bluejoe2008@github|Computer Network Information Center, CAS | big data platform for NSFC, use igraph to show research networks|-|
 |sndnyang@github|Georgia State University|Enhanced version with a CmpInfoBox and searching in property-keyword<br>For a general purpose, like a topology graph/mindmap|https://github.com/sndnyang/InteractiveGraph, http://blog.zhimind.com/kg.html|
 
+### articles
+
+* 利用Tushare数据实现知识图谱效果. https://xueqiu.com/9103835084/124959949
+* InteractiveGraph 实现酷炫关系图谱之前瞻. https://desertsx.github.io/post/interactivegraph-part1/
+* 使用Neo4j+InteractiveGraph实现豆瓣电影知识图谱可视化. https://www.jianshu.com/p/4c0f798e16b7
+* 安利一个惊艳的红楼梦可视化作品. https://zhuanlan.zhihu.com/p/44584551
+* Python分析红楼梦，宝玉和十二钗的人物关系. https://my.oschina.net/u/4599719/blog/4634751
