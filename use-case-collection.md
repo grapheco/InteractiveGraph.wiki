@@ -12,3 +12,4 @@
 * 安利一个惊艳的红楼梦可视化作品. https://zhuanlan.zhihu.com/p/44584551
 * Python分析红楼梦，宝玉和十二钗的人物关系. https://my.oschina.net/u/4599719/blog/4634751
 * 2020年最新知识图谱（python） 机器学习 深度学习进阶. https://www.bilibili.com/video/BV14a4y1j7mg?p=13
+* 河南省新冠病患知识图谱可视分析系统. https://www.jiqizhixin.com/articles/2020-03-22-7
