@@ -3,6 +3,7 @@
 |-|-|-|-|
 |bluejoe2008@github|Computer Network Information Center, CAS | big data platform for NSFC, use igraph to show research networks|-|
 |sndnyang@github|Georgia State University|Enhanced version with a CmpInfoBox and searching in property-keyword<br>For a general purpose, like a topology graph/mindmap|https://github.com/sndnyang/InteractiveGraph, http://blog.zhimind.com/kg.html|
+|-|Wangxuan Institute of Computer Technology Data Management Lab, Peking University|gStore is a graph database engine for managing large graph-structured data, which is open-source and targets at Linux operation systems. gStore cloud platform is the cloud service version of gstore system.|http://cloud.gstore.cn/|
 
 ### articles
 
